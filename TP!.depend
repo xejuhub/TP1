@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1759777031 source:c:\users\diego\documents\tp!\src\mecanico.cpp
+	"Mecanico.h"
+
+1759777031 c:\users\diego\documents\tp!\include\mecanico.h
+	<string>
+
